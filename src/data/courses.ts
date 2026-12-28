@@ -10,7 +10,15 @@ import imgPsicologiaDev from "@/app/img/psicologia do dev. e da.jpeg";
 import imgPsicomotricidade from "@/app/img/psicomotricidade.jpeg";
 import imgPsicopedagogia from "@/app/img/psicopedagodia_clinst.jpeg";
 import imgTranstornos from "@/app/img/transtornos_apr.jpeg";
+import {
+  defaultCoursePrices,
+  psicopedagogiaPrices,
+  type CoursePrices,
+} from "@/data/course-prices";
 import { newCourses } from "@/data/new-courses";
+
+export type { CoursePrices };
+export { defaultCoursePrices, psicopedagogiaPrices };
 
 export type CourseAreaId =
   | "educacao"
@@ -33,6 +41,7 @@ export type Course = {
   slug: string;
   title: string;
   price: string;
+  prices: CoursePrices;
   area: CourseAreaId;
   fullDescription: string;
   syllabus: string;
@@ -47,7 +56,8 @@ export const courses: Course[] = [
   {
     slug: "educacao-inclusiva",
     title: "Educação Inclusiva",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "educacao",
     fullDescription:
       "Curso voltado à formação de profissionais para atuação na educação inclusiva, abordando políticas públicas, práticas pedagógicas e uso de tecnologias educacionais.",
@@ -75,7 +85,8 @@ export const courses: Course[] = [
   {
     slug: "gestao-supervisao-escolar",
     title: "Gestão e Supervisão Escolar",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "educacao",
     fullDescription:
       "Formação voltada à gestão educacional, abordando liderança, organização escolar e processos administrativos.",
@@ -101,7 +112,8 @@ export const courses: Course[] = [
   {
     slug: "libras",
     title: "LIBRAS",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "educacao",
     fullDescription:
       "Capacita profissionais para atuação com a Língua Brasileira de Sinais no contexto educacional.",
@@ -130,7 +142,8 @@ export const courses: Course[] = [
   {
     slug: "psicologia-desenvolvimento-personalidade",
     title: "Psicologia do Desenvolvimento e da Personalidade",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "saude",
     fullDescription:
       "Estuda os processos de desenvolvimento humano e formação da personalidade.",
@@ -158,7 +171,8 @@ export const courses: Course[] = [
   {
     slug: "transtornos-aprendizagem",
     title: "Transtornos de Aprendizagem",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "saude",
     fullDescription:
       "Aborda identificação e intervenção em dificuldades e transtornos de aprendizagem.",
@@ -189,7 +203,8 @@ export const courses: Course[] = [
   {
     slug: "docencia-ensino-fundamental-medio",
     title: "Docência do Ensino Fundamental e Médio",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "educacao",
     fullDescription:
       "Formação docente com foco em práticas pedagógicas e organização do ensino.",
@@ -215,7 +230,8 @@ export const courses: Course[] = [
   {
     slug: "psicomotricidade",
     title: "Psicomotricidade",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "saude",
     fullDescription:
       "Curso voltado ao desenvolvimento psicomotor e suas aplicações educacionais.",
@@ -239,7 +255,8 @@ export const courses: Course[] = [
   {
     slug: "psicopedagogia",
     title: "Psicopedagogia Clínica e Institucional",
-    price: "R$ 99,90/mês",
+    price: "R$ 119,90/mês",
+    prices: psicopedagogiaPrices,
     area: "saude",
     fullDescription:
       "Forma profissionais para atuação psicopedagógica em contextos clínicos e institucionais.",
@@ -267,7 +284,8 @@ export const courses: Course[] = [
   {
     slug: "assistencia-social-saude-publica",
     title: "Assistência Social e Saúde Pública",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "saude",
     fullDescription:
       "Capacita profissionais para atuação na gestão e execução de políticas públicas em saúde e assistência social.",
@@ -290,7 +308,8 @@ export const courses: Course[] = [
   {
     slug: "instrumentalidade-servico-social",
     title: "Instrumentalidade do Serviço Social",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "servico-social",
     fullDescription:
       "Formação voltada ao desenvolvimento de competências técnicas e práticas no serviço social.",

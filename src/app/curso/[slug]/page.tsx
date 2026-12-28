@@ -139,12 +139,24 @@ export default function CursoPage({
               INVESTIMENTO
             </h2>
             <div className="mt-4 rounded-2xl border border-white/10 bg-white/5 p-5">
-              <p className="text-xs text-white/60">Preço</p>
+              <p className="text-xs text-white/60">2 primeiras mensalidades</p>
               <p className="mt-1 text-2xl font-semibold tracking-tight text-white">
-                {course.price}
+                {course.prices.firstTwoMonths}
               </p>
-              <p className="mt-2 text-xs leading-5 text-white/55">
-                Condições e disponibilidade podem variar.
+              <p className="mt-4 text-xs text-white/60">A partir da 3ª mensalidade</p>
+              <p className="mt-1 text-xl font-semibold tracking-tight text-white">
+                {course.prices.punctuality}
+              </p>
+              <p className="mt-1 text-xs leading-5 text-white/55">
+                Pagando em dia. Sem o desconto de pontualidade:{" "}
+                {course.prices.original}.
+              </p>
+              <p className="mt-3 text-xs leading-5 text-white/55">
+                Quem já se formou na FEMAF: {course.prices.egress} a partir da 3ª
+                mensalidade.
+              </p>
+              <p className="mt-3 text-xs leading-5 text-white/55">
+                Os descontos não se somam.
               </p>
             </div>
 

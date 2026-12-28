@@ -6,6 +6,10 @@ export type CourseCardCourse = {
   slug: string;
   title: string;
   fullDescription: string;
+  prices: {
+    firstTwoMonths: string;
+    punctuality: string;
+  };
   image?: string | StaticImageData;
 };
 
@@ -47,6 +51,12 @@ export function CourseCard({ course }: { course: CourseCardCourse }) {
           </h3>
           <p className="mt-2 text-sm leading-6 text-white/65">
             {course.fullDescription}
+          </p>
+          <p className="mt-3 text-sm font-semibold text-white/90">
+            2 primeiras: {course.prices.firstTwoMonths}
+          </p>
+          <p className="mt-1 text-xs leading-5 text-white/60">
+            Depois: {course.prices.punctuality} pagando em dia
           </p>
 
           <div className="mt-5 flex flex-col gap-3 sm:flex-row">

@@ -1,4 +1,5 @@
 import type { Course } from "@/data/courses";
+import { defaultCoursePrices } from "@/data/course-prices";
 
 import imgDocenciaCampoQuilombola from "@/app/img/Docência-da-Educação-de-Campo,-Quilombola-e-Afro-brasileira-femaf.png";
 import imgDocenciaHistoria from "@/app/img/Docência-de-História-para-Educação-Básica-femaf.png";
@@ -43,7 +44,8 @@ export const newCourses: Course[] = [
   {
     slug: "docencia-educacao-campo-quilombola-afro-brasileira",
     title: "Docência da Educação de Campo, Quilombola e Afro-Brasileira",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "educacao",
     fullDescription:
       "Formação para docentes atuarem com perspectiva étnico-racial, educação do campo e comunidades quilombolas na educação básica.",
@@ -66,7 +68,8 @@ export const newCourses: Course[] = [
   {
     slug: "docencia-ensino-historia-educacao-basica",
     title: "Docência do Ensino de História para a Educação Básica",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "educacao",
     fullDescription:
       "Especialização para professores de História desenvolverem fundamentos teóricos e práticas de ensino na educação básica.",
@@ -92,7 +95,8 @@ export const newCourses: Course[] = [
   {
     slug: "docencia-ensino-geografia-educacao-basica",
     title: "Docência do Ensino de Geografia para Educação Básica",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "educacao",
     fullDescription:
       "Capacita docentes de Geografia com base teórica e práticas pedagógicas para a educação básica.",
@@ -113,7 +117,8 @@ export const newCourses: Course[] = [
   {
     slug: "docencia-ensino-matematica-educacao-basica",
     title: "Docência do Ensino de Matemática para Educação Básica",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "educacao",
     fullDescription:
       "Formação docente em Matemática com foco em práticas de ensino, ludicidade e uso de tecnologias na educação básica.",
@@ -134,7 +139,8 @@ export const newCourses: Course[] = [
   {
     slug: "educacao-infantil-neurociencia",
     title: "Educação Infantil e Neurociência",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "educacao",
     fullDescription:
       "Integra fundamentos da educação infantil com neurociências aplicadas à aprendizagem e ao desenvolvimento na primeira infância.",
@@ -164,7 +170,8 @@ export const newCourses: Course[] = [
     slug: "fundamentos-alfabetizacao-letramento",
     title:
       "Fundamentos da Alfabetização e Letramento para o Ensino Fundamental",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "educacao",
     fullDescription:
       "Formação para atuação em alfabetização e letramento no ensino fundamental, com foco em metodologias e contextos diversos.",
@@ -203,7 +210,8 @@ export const newCourses: Course[] = [
   {
     slug: "tecnologias-educacionais-ensino-hibrido",
     title: "Tecnologias Educacionais e Ensino Híbrido",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "educacao",
     fullDescription:
       "Capacita profissionais para planejar, gerir e ofertar cursos com tecnologias educacionais e modalidade híbrida.",
@@ -228,7 +236,8 @@ export const newCourses: Course[] = [
   {
     slug: "mba-gestao-pessoas-rh",
     title: "MBA em Gestão de Pessoas (RH)",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "administracao",
     fullDescription:
       "Formação em gestão de pessoas, processos de RH, legislação trabalhista e desenvolvimento por competências.",
@@ -250,7 +259,8 @@ export const newCourses: Course[] = [
   {
     slug: "mba-gestao-empresarial",
     title: "MBA em Gestão Empresarial / Administração",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "administracao",
     fullDescription:
       "MBA voltado à gestão empresarial com governança, informação, marketing, projetos, produção, finanças e contabilidade.",
@@ -276,7 +286,8 @@ export const newCourses: Course[] = [
   {
     slug: "mba-financas-controladoria",
     title: "MBA em Finanças e Controladoria",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "administracao",
     fullDescription:
       "MBA com foco em finanças, contabilidade e controle na administração pública e gestão de recursos institucionais.",
@@ -302,7 +313,8 @@ export const newCourses: Course[] = [
   {
     slug: "mba-marketing-digital",
     title: "MBA em Marketing Digital",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "administracao",
     fullDescription:
       "Formação em estratégias digitais, mídias, e-commerce, métricas de performance e experiência do usuário.",
@@ -331,7 +343,8 @@ export const newCourses: Course[] = [
   {
     slug: "mba-gestao-comercial-vendas",
     title: "MBA em Gestão Comercial e Vendas",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "administracao",
     fullDescription:
       "MBA para líderes comerciais com foco em vendas, marketing, finanças corporativas, big data e comportamento do consumidor.",
@@ -355,7 +368,8 @@ export const newCourses: Course[] = [
   {
     slug: "mba-lideranca-inovacao",
     title: "MBA em Liderança e Inovação",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "administracao",
     fullDescription:
       "Desenvolve competências de liderança, inovação organizacional, gestão de mudanças e transformação digital.",
@@ -394,7 +408,8 @@ export const newCourses: Course[] = [
   {
     slug: "mba-gestao-estrategica-negocios",
     title: "MBA em Gestão Estratégica de Negócios",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "administracao",
     fullDescription:
       "Formação em planejamento estratégico, finanças, marketing, operações, inovação e tomada de decisão.",
@@ -429,7 +444,8 @@ export const newCourses: Course[] = [
   {
     slug: "pos-inteligencia-artificial",
     title: "Pós em Inteligência Artificial",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "tecnologia",
     fullDescription:
       "Formação em fundamentos de IA, machine learning, deep learning, NLP, ciência de dados e aplicações inteligentes.",
@@ -457,7 +473,8 @@ export const newCourses: Course[] = [
   {
     slug: "pos-seguranca-informacao",
     title: "Pós em Segurança da Informação",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "tecnologia",
     fullDescription:
       "Capacita profissionais em segurança da informação, governança, criptografia, redes e conformidade.",
@@ -487,7 +504,8 @@ export const newCourses: Course[] = [
   {
     slug: "pos-analise-sistemas-ti",
     title: "Pós em Análise de Sistemas / TI",
-    price: "R$ 89,90/mês",
+    price: "R$ 109,90/mês",
+    prices: defaultCoursePrices,
     area: "tecnologia",
     fullDescription:
       "Formação em fundamentos de TI, arquitetura de sistemas, banco de dados, segurança e transformação digital.",
