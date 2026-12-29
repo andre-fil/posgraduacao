@@ -7,7 +7,8 @@
     "build": "next build",
     "export": "node scripts/clean.mjs && next build",
     "start": "next start",
-    "lint": "next lint --no-cache"
+    "lint": "next lint --no-cache",
+    "generate-agent": "node scripts/write-agent-knowledge-page.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.38.0",

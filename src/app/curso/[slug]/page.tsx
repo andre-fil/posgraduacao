@@ -152,11 +152,11 @@ export default function CursoPage({
                 {course.prices.original}.
               </p>
               <p className="mt-3 text-xs leading-5 text-white/55">
-                Quem já se formou na FEMAF: {course.prices.egress} a partir da 3ª
-                mensalidade.
+                Quem já se formou na FEMAF: {course.prices.egress} de desconto a
+                partir da 3ª mensalidade.
               </p>
               <p className="mt-3 text-xs leading-5 text-white/55">
-                Os descontos não se somam.
+                O teto de desconto da pós é 60%. Os descontos não se somam.
               </p>
             </div>
 
